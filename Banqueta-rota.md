@@ -1,6 +1,10 @@
 <p align="center">
 <img src="https://user-images.githubusercontent.com/50057640/83453189-564b2a80-a45a-11ea-8161-dcc692ced3ab.png" height="400">
 </p>
+<p align="center">
+<img src="https://user-images.githubusercontent.com/50057640/83888033-91df4080-a749-11ea-835c-273edb8c4059.JPG" height="400">
+</p>
+
 
 ### Descripción del problema:
 Banquetas rotas
