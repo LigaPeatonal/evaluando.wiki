@@ -4,6 +4,9 @@
 <p align="center">
 <img src="https://user-images.githubusercontent.com/50057640/83890623-4d08d900-a74c-11ea-8f2d-2cab887f79b6.JPG" height="400">
 </p>
+<p align="center">
+<img src="https://user-images.githubusercontent.com/50057640/83890775-7e81a480-a74c-11ea-853f-14ebae51b595.JPG" height="400">
+</p>
 ### Descripción del problema:
 banquetas con obstáculos fijos
 <br>
