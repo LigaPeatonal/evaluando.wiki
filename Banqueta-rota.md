@@ -4,6 +4,9 @@
 <p align="center">
 <img src="https://user-images.githubusercontent.com/50057640/83888033-91df4080-a749-11ea-835c-273edb8c4059.JPG" height="400">
 </p>
+<p align="center">
+<img src="https://user-images.githubusercontent.com/50057640/83888234-d8cd3600-a749-11ea-8ede-795b5cd4c39d.JPG" height="400">
+</p>
 
 
 ### Descripción del problema:
