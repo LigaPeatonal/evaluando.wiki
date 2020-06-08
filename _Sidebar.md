@@ -10,6 +10,7 @@
 
 **2. Principales problemas de rampas y soluciones replicables**
 * [Mal hecha](https://github.com/LigaPeatonal/evaluando/wiki/Rampa-mal-hecha)
+* [Mal ubicada](https://github.com/LigaPeatonal/evaluando/wiki/Rampa-mal-ubicada)
 * [Ausente en intersección de tipo "T"](https://github.com/LigaPeatonal/evaluando/wiki/Rampa-peatonal-ausente-en-intersecci%C3%B3n-de-tipo-%22T%22)
 * [Ausente en intersección tipo "+"](https://github.com/LigaPeatonal/evaluando/wiki/Rampa-peatonal-ausente-en-intersecci%C3%B3n-tipo-%22cruz%22)
 * [Ausente con obstáculos fijos](https://github.com/LigaPeatonal/evaluando/wiki/Rampa-peatonal-ausente-con-obst%C3%A1culos-fijos)
