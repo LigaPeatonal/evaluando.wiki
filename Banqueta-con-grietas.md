@@ -3,7 +3,8 @@
 </p>
 
 ### Descripción del problema:
-Banqueta con grietas
+Se refiere a cuando en el material de la superficie de la banqueta presenta grietas.
+
 <br>
 ### Solución al problema: 
 a)
