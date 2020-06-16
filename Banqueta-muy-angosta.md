@@ -3,7 +3,7 @@
 </p>
 
 ### Descripción del problema:
-Banqueta muy angosta
+Se refiere a cuando la banqueta no cuenta con el ancho mínimo que garantice una circulación peatonal libre y segura, esta franja de circulación puede variar entre 120 a 200 cms según el Manual de Normas Técnicas de Accesibilidad de la CMDX, medida que puede cambiar de acuerdo a los reglamentos y normas de cada ciudad. También se usa como referencia que mínimo el ancho de la banqueta permita el paso de al menos una silla de ruedas.
 <br>
 ### Solución al problema: 
 a)
