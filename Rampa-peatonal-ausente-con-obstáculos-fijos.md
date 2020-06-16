@@ -3,7 +3,7 @@
 </p>
 
 ### Descripción del problema:
-Falta de rampa peatonal en donde primero es necesario retirar obstáculos fijos 
+Se refiere a la ausencia de rampas para cruzar la calle y en donde además, existen obstáculos fijos en las esquinas que impiden el tránsito libre y representan barreras visuales para peatones.
 <br>
 ### Solución al problema: 
 a)
