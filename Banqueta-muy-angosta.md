@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://user-images.githubusercontent.com/50057640/83888886-bbe53280-a74a-11ea-8f3d-8935426721ce.JPG" height="400">
+<img src="https://user-images.githubusercontent.com/50057640/83888886-bbe53280-a74a-11ea-8f3d-8935426721ce.JPG" height="300">
 </p>
 
 ### Descripción del problema:
