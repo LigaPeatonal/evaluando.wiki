@@ -3,7 +3,7 @@
 </p>
 
 ### Descripción del problema:
-Rampa mal ubicada 
+Se refiere a la ubicación inadecuada de las rampa. Esto puede ser que estén desfasadas de las líneas de cruce o cebras peatonales existentes, o de las líneas de deseo peatonal en caso de no existir cruce señalado o cebra.
 <br>
 ### Solución al problema: 
 a)
