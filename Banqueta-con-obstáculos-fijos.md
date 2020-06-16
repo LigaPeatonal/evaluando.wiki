@@ -10,7 +10,6 @@
 
 ### Descripción del problema:
 Se refiere a cuando en la sección de la banqueta existe algún elemento físico que está fijo a la misma y que por su ubicación, en la franja de circulación peatonal, representa una barrera para transitar libremente. Estos elementos pueden ser postes, casetas de teléfono, maceteros, bolardos (mal ubicados), tocones, rampas para sillas de ruedas, cables tensores, anuncios publicitarios, bancas, entre otros.
-
 <br>
 ### Solución al problema: 
 a)
