@@ -5,7 +5,7 @@
 </p>
 
 ### Descripción del problema:
-Entradas a cocheras 
+Se refiere a cuando la banqueta presenta una pendiente que hace que su superficie sea irregular en cuanto al nivel, y que dificulta el tránsito seguro y accesible. Esto debido a que el frente del predio particular tiene un acceso a cochera y por lo tanto la banqueta tiene una o más rampas para que un vehículo pueda entrar, lo que se vuelve una barrera en la franja de circulación para peatones. Estas rampas pueden ocupar una sección o todo el ancho de banqueta.
 <br>
 ### Solución al problema: 
 a)
