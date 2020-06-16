@@ -3,7 +3,7 @@
 * [Muy angosta](https://github.com/LigaPeatonal/evaluando/wiki/Banqueta-muy-angosta)
 * [Entrada a cocheras](https://github.com/LigaPeatonal/evaluando/wiki/Entradas-a-cocheras)
 * [Rota](https://github.com/LigaPeatonal/evaluando/wiki/Banqueta-rota)
-* [Alcantarilla rota](https://github.com/LigaPeatonal/evaluando/wiki/Banqueta-con-alcantarilla-rota)
+* [Tapa de registro rota](https://github.com/LigaPeatonal/evaluando/wiki/Banqueta-con-tapa-de-registro-rota)
 * [Grietas](https://github.com/LigaPeatonal/evaluando/wiki/Banqueta-con-grietas)
 * [Obstáculos fijos](https://github.com/LigaPeatonal/evaluando/wiki/Banqueta-con-obst%C3%A1culos-fijos)
 * [Obstáculos móviles](https://github.com/LigaPeatonal/evaluando/wiki/Banqueta-con-obst%C3%A1culos-m%C3%B3viles)
