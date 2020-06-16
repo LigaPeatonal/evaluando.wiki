@@ -3,7 +3,7 @@
 </p>
 
 ### Descripción del problema:
-Banquetas con alcantarilla rota
+Se refiere a cuando las tapas de registros de distintos servicios (que pueden ser, telefonía, cable, luz eléctrica) y que forman parte de la superficie de la banqueta, están rotas o faltan, lo que genera un hueco que representa un riesgo para transitar.
 <br>
 ### Solución al problema: 
 a)
