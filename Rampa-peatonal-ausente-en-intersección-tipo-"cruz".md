@@ -3,7 +3,7 @@
 </p>
 
 ### Descripción del problema:
-Falta de rampas peatonales en intersección tipo "+" 
+Se refiere a la ausencia de rampas para cruzar la calle en una intersección tipo +. Esto es la ausencia de rampas en las cuatro esquinas a donde llegan las líneas de cruce, cebras peatonales o de las líneas de deseo peatonal en caso de no existir cruce señalado o cebra.
 <br>
 ### Solución al problema: 
 a)
