@@ -10,7 +10,7 @@
 
 
 ### Descripción del problema:
-Banquetas rotas
+Se refiere a cuando la superficie de la banqueta presenta irregularidades debido a que ha sufrido daños que pueden ir desde el material de la superficie fragmentado, hasta la inexistencia de superficie para caminar.
 <br>
 ### Solución al problema: 
 a)
