@@ -3,9 +3,7 @@
 </p>
 
 ### Descripción del problema:
-Rampa muy angosta
-<br>
-Falta de pavimento podotáctil 
+Se refiere a las rampas que no cumplen con las características de diseño necesarias para cumplir su función y brindar condiciones de accesibilidad universal en la banqueta, principalmente para el uso de silla de ruedas, carriolas, personas con bastón, personas con movilidad limitada. Las características de diseño se refieren a la ubicación, el ancho y pendiente de la rampa.
 <br>
 ### Solución al problema: 
 a)
