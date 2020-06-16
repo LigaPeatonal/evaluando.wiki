@@ -3,7 +3,7 @@
 </p>
 
 ### Descripción del problema:
-Falta de rampa peatonal en intersección de tipo "T"
+Se refiere a la ausencia de rampas para cruzar la calle en una intersección tipo T. Esto es la ausencia de rampas entre la esquina de cruce y la banqueta a donde llega la línea de cruce, cebra peatonal o, de las líneas de deseo peatonal en caso de no existir cruce señalado o cebra.
 <br>
 ### Solución al problema: 
 a)
