@@ -6,7 +6,7 @@
 </p>
 
 ### Descripción del problema:
-Se refiere a cuando en la sección de la banqueta existe algún elemento físico movible y que por su ubicación, en la franja de circulación peatonal, representan una barrera para transitar libremente. Estos elementos pueden ser macetes, rampas para sillas de ruedas, rampas para automóviles, anuncios publicitarios, bancas, entre otros.
+Se refiere a cuando en la sección de la banqueta existe algún elemento físico movible y que por su ubicación, en la franja de circulación peatonal, representan una barrera para transitar libremente. Estos elementos pueden ser macetas, rampas para sillas de ruedas, rampas para automóviles, anuncios publicitarios, bancas, entre otros.
 <br>
 ### Solución al problema: 
 a)
